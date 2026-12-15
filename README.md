@@ -1,5 +1,5 @@
 # Cybersecurity Portfolio
-Welcome to my cybersecurity portfolio! Below are hands-on projects demonstrating my skills in SQL querying, Linux file permissions, and security compliance. 
+Welcome to my cybersecurity portfolio! Below are hands-on projects demonstrating my skills in SQL querying, Linux file permissions, security compliance, and more. 
 ## Projects
 * ** [Cybersecurity Incident Report](Cybersecurity%20incident%20report.pdf)** - Analyzed TCP network logs to identify a SYN flood DoS attack.
 * ** [Apply Filters to SQL Queries](Apply%20filters%20%to%20SQL%20queries.pdf)** - Used SQL logical operators and pattern matching in MariaDB to investigate unauthorized login attempts and audit employee records.
